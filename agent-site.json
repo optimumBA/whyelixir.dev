@@ -2,7 +2,7 @@
   "origin": "https://whyelixir.dev",
   "name": "Why Elixir?",
   "description": "An introduction to Elixir, its ecosystem and the reasons to consider it for a software project.",
-  "contact": "consulting@optimum.ba",
+  "contact": "almir@optimum.ba",
   "siteType": "content",
   "about": [
     "Why Elixir? is an introductory reference website from Optimum Tech. It explains reasons to consider Elixir and points readers toward the language, community and ecosystem. The page discusses software concerns such as concurrency, scalability and maintainability alongside examples of areas where Elixir can be used.",
@@ -28,7 +28,7 @@
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "consulting",
-      "email": "consulting@optimum.ba"
+      "email": "almir@optimum.ba"
     },
     "sameAs": [
       "https://github.com/optimumBA",
